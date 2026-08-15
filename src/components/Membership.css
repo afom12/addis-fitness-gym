@@ -1,0 +1,127 @@
+.membership {
+  background: var(--ink-2);
+}
+
+.membership__layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(40px, 6vw, 90px);
+  align-items: center;
+}
+
+.membership__intro {
+  margin-bottom: 0;
+}
+
+.membership__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.membership__whatsapp-note {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--paper-dim);
+  margin-top: 4px;
+}
+
+.membership-card {
+  position: relative;
+  background: var(--ink-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.membership-card__ribbon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--ember), var(--amber));
+}
+
+.membership-card__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 26px;
+  margin-top: 4px;
+}
+
+.membership-card__price {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  color: var(--amber);
+  letter-spacing: 0.03em;
+}
+
+.membership-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 6px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 14.5px;
+  color: var(--paper-dim);
+}
+
+.membership-card__list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.membership-card__list li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ember);
+  flex-shrink: 0;
+}
+
+.membership-card__list-note {
+  color: var(--paper-dim);
+  font-style: italic;
+  opacity: 0.85;
+}
+
+.membership-card__confirm {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.03em;
+  color: var(--paper-dim);
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .membership__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .membership-card {
+    padding: 30px 24px;
+  }
+
+  .membership__actions .btn {
+    width: 100%;
+  }
+
+  .membership__actions {
+    flex-direction: column;
+  }
+}
